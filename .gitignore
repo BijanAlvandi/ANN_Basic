@@ -176,3 +176,8 @@ cython_debug/
 .pypirc
 
 Data/
+
+chat_agent.py
+file_agent.py
+main_agent.py
+project_scanner.py
